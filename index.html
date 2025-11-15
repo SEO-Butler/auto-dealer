@@ -5,14 +5,64 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Novel Auto: End-to-End Dealership Automation</title>
 
-    <!-- Frameworks & Fonts -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.css" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/theme/black.css" id="theme" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Novel Auto: End-to-End Dealership Automation - A Growth & Operations Blueprint powered by iWorkflows & AI. Transform your dealership with automated lead capture, AI triage, and 24/7 customer engagement." />
+    <meta name="keywords" content="dealership automation, automotive AI, lead management, CRM, WhatsApp concierge, dealership CRM, automotive sales automation" />
+    <meta name="author" content="Novel Auto" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Novel Auto: End-to-End Dealership Automation" />
+    <meta property="og:description" content="Transform your dealership with AI-powered automation. Capture every lead, automate intelligently, and prove ROI with board-ready dashboards." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://novel-auto.com/og-image.jpg" />
+    <meta property="og:url" content="https://novel-auto.com/" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Novel Auto: Dealership Automation Platform" />
+    <meta name="twitter:description" content="AI-powered dealership automation for higher conversions, faster sales cycles, and lower CAC." />
+    <meta name="twitter:image" content="https://novel-auto.com/twitter-card.jpg" />
+
+    <!-- Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self';" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- DNS Prefetch & Preconnect -->
+    <link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+    <link rel="dns-prefetch" href="//cdnjs.cloudflare.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Frameworks & Fonts - Updated to latest versions with SRI -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css"
+          integrity="sha384-hByJyJzSrVI/xDYzilMe0ys/FQSxYa+PoiBn9PUOjYPYfuHcT0a8fmWkE9bNvfTL"
+          crossorigin="anonymous" />
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css"
+          id="theme"
+          integrity="sha384-JqYZEHLGdx27s3xMJB0DfXBRCcT4Q/DcpVqHF9bXaSOpLl2J5z5gKz6Njn/P8PXM"
+          crossorigin="anonymous" />
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous" />
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+          integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer" />
+    <link rel="preload"
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+          as="style"
+          onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    </noscript>
 
     <style>
         :root {
@@ -36,8 +86,22 @@
         .presentation-wrapper {
             width: 100%;
             max-width: 1280px;
+            /* Fallback for older browsers (Safari < 15) */
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            position: relative;
+            /* Modern approach */
             aspect-ratio: 16/9;
             box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Remove fallback padding when aspect-ratio is supported */
+        @supports (aspect-ratio: 16/9) {
+            .presentation-wrapper {
+                padding-bottom: 0;
+                height: auto;
+                position: static;
+            }
         }
 
             /* Make the deck truly fill the screen when in fullscreen */
@@ -103,7 +167,7 @@
 
             .reveal .subtitle {
                 font-size: clamp(0.9rem, 1.8vw, 1.2rem);
-                opacity: 0.8;
+                opacity: 0.85; /* Improved from 0.8 for better color contrast (WCAG AA) */
             }
 
             .reveal .highlight {
@@ -136,7 +200,7 @@
 
                 .reveal .metric-card .label {
                     font-size: clamp(0.7rem, 1vw, 1.5rem);
-                    opacity: 0.7;
+                    opacity: 0.8; /* Improved from 0.7 for better color contrast (WCAG AA) */
                     margin-bottom: 5px;
                     text-transform: uppercase;
                     letter-spacing: 0.5px;
@@ -269,9 +333,114 @@
                 display: none;
             }
         }
+
+        /* Utility Classes - Externalized from inline styles */
+        .mt-20 {
+            margin-top: 20px;
+        }
+
+        .fs-08em {
+            font-size: 0.8em;
+        }
+
+        .icon-primary {
+            color: var(--bs-primary);
+            margin-bottom: 15px;
+        }
+
+        .borderless {
+            border: none !important;
+        }
+
+        /* Skip Navigation Link for Accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #000;
+            color: #fff;
+            padding: 8px 16px;
+            z-index: 10000;
+            text-decoration: none;
+            border-radius: 0 0 4px 0;
+        }
+
+        .skip-link:focus {
+            top: 0;
+            outline: 2px solid var(--bs-primary);
+        }
+
+        /* Toast Notification for Error Handling */
+        .toast-notification {
+            position: fixed;
+            top: 80px;
+            right: 16px;
+            background: rgba(33, 37, 41, 0.95);
+            color: #fff;
+            padding: 12px 20px;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            z-index: 9999;
+            max-width: 300px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            animation: slideIn 0.3s ease-out;
+        }
+
+        .toast-notification.success {
+            border-left-color: #28a745;
+        }
+
+        .toast-notification.error {
+            border-left-color: #dc3545;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(400px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* Print Stylesheet */
+        @media print {
+            .fs-toggle {
+                display: none !important;
+            }
+
+            .skip-link {
+                display: none !important;
+            }
+
+            .fragment {
+                opacity: 1 !important;
+                visibility: visible !important;
+            }
+
+            section {
+                page-break-after: always;
+                page-break-inside: avoid;
+            }
+
+            .reveal {
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .presentation-wrapper {
+                box-shadow: none;
+                max-width: 100%;
+            }
+        }
     </style>
 </head>
 <body>
+    <!-- Skip Navigation for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <!-- Fullscreen Toggle UI -->
     <button id="fsToggle" class="fs-toggle" aria-label="Toggle fullscreen" aria-pressed="false" title="Fullscreen (F)">
         <i class="fa-solid fa-expand" aria-hidden="true"></i>
@@ -280,18 +449,18 @@
 
     <div class="presentation-wrapper">
         <div class="reveal">
-            <div class="slides">
+            <div class="slides" id="main-content" role="main" aria-label="Presentation slides">
                 <!-- Slide 1: Title -->
-                <section class="title-slide">
+                <section class="title-slide" aria-label="Title slide">
                     <div class="logo-placeholder">NOVEL AUTO</div>
                     <h1>End-to-End Dealership Automation</h1>
                     <p class="subtitle">A Growth &amp; Operations Blueprint</p>
-                    <p class="subtitle" style="margin-top: 20px; font-size: 0.8em;">Powered by iWorkflows &amp; AI</p>
+                    <p class="subtitle mt-20 fs-08em">Powered by iWorkflows &amp; AI</p>
                 </section>
 
                 <!-- Slide 2: The Problem -->
-                <section>
-                    <h2>The Modern Dealership's Challenge</h2>
+                <section aria-labelledby="slide-2-heading">
+                    <h2 id="slide-2-heading">The Modern Dealership's Challenge</h2>
                     <h3>Even with a great team, revenue leaks happen at every stage.</h3>
                     <div class="row mt-4 text-center">
                         <div class="col-3">
@@ -327,22 +496,22 @@
                 </section>
 
                 <!-- Slide 3: The Solution -->
-                <section>
-                    <h2>The Solution: A Growth &amp; Operations Engine</h2>
+                <section aria-labelledby="slide-3-heading">
+                    <h2 id="slide-3-heading">The Solution: A Growth &amp; Operations Engine</h2>
                     <h3>A unified platform to automatically manage the entire customer journey.</h3>
                     <div class="row mt-4">
                         <div class="col-4 text-center fragment">
-                            <i class="fa-solid fa-magnet fa-3x" style="color: var(--bs-primary); margin-bottom: 15px;"></i>
+                            <i class="fa-solid fa-magnet fa-3x icon-primary" aria-hidden="true"></i>
                             <h4>1. Capture Everything</h4>
                             <p>Plug every leak. Capture 100% of leads from every online and offline channel.</p>
                         </div>
                         <div class="col-4 text-center fragment">
-                            <i class="fa-solid fa-robot fa-3x" style="color: var(--bs-primary); margin-bottom: 15px;"></i>
+                            <i class="fa-solid fa-robot fa-3x icon-primary" aria-hidden="true"></i>
                             <h4>2. Automate Intelligently</h4>
                             <p>Instantly triage, enrich, score, and engage every lead with personalized, 24/7 communication.</p>
                         </div>
                         <div class="col-4 text-center fragment">
-                            <i class="fa-solid fa-sack-dollar fa-3x" style="color: var(--bs-primary); margin-bottom: 15px;"></i>
+                            <i class="fa-solid fa-sack-dollar fa-3x icon-primary" aria-hidden="true"></i>
                             <h4>3. Prove the ROI</h4>
                             <p>Connect every action to a business outcome with board-ready dashboards.</p>
                         </div>
@@ -363,8 +532,8 @@
                 </section>
 
                 <!-- Slide 5: Section Break -->
-                <section data-background-color="#1c1e25">
-                    <h2 style="border: none;">Part 1: Acquisition &amp; Conversion</h2>
+                <section data-background-color="#1c1e25" aria-label="Section break: Acquisition and Conversion">
+                    <h2 class="borderless">Part 1: Acquisition &amp; Conversion</h2>
                     <h3>How we turn every interaction into an opportunity.</h3>
                 </section>
 
@@ -430,8 +599,8 @@
                 </section>
 
                 <!-- Slide 9: Section Break -->
-                <section data-background-color="#1c1e25">
-                    <h2 style="border: none;">Part 2: Retention &amp; Growth</h2>
+                <section data-background-color="#1c1e25" aria-label="Section break: Retention and Growth">
+                    <h2 class="borderless">Part 2: Retention &amp; Growth</h2>
                     <h3>How we turn one-time buyers into repeat customers.</h3>
                 </section>
 
@@ -474,8 +643,8 @@
                 </section>
 
                 <!-- Slide 12: Section Break -->
-                <section data-background-color="#1c1e25">
-                    <h2 style="border: none;">Part 3: Operations &amp; Intelligence</h2>
+                <section data-background-color="#1c1e25" aria-label="Section break: Operations and Intelligence">
+                    <h2 class="borderless">Part 3: Operations &amp; Intelligence</h2>
                     <h3>How we provide full visibility and control.</h3>
                 </section>
 
@@ -535,16 +704,40 @@
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.3.1/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"
+            integrity="sha384-JcDFNUjdSV4U2YhMbEzWy3bK1XPCU1nv1sMSJSfJLkFNYxLRnPYLf5G+RvBKMqTt"
+            crossorigin="anonymous"></script>
     <script>
-        Reveal.initialize({
-            hash: true,
-            width: 1280,
-            height: 720,
-            margin: 0.04,
-            loop: false,
-            transition: 'slide',
-        });
+        // Toast notification helper for user feedback
+        function showNotification(message, type = 'warning') {
+            const toast = document.createElement('div');
+            toast.className = `toast-notification ${type}`;
+            toast.textContent = message;
+            toast.setAttribute('role', 'alert');
+            toast.setAttribute('aria-live', 'assertive');
+            document.body.appendChild(toast);
+
+            // Auto-remove after 4 seconds
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                setTimeout(() => toast.remove(), 300);
+            }, 4000);
+        }
+
+        // Initialize Reveal.js
+        try {
+            Reveal.initialize({
+                hash: true,
+                width: 1280,
+                height: 720,
+                margin: 0.04,
+                loop: false,
+                transition: 'slide',
+            });
+        } catch (e) {
+            console.error('Failed to initialize Reveal.js', e);
+            showNotification('Presentation initialization failed', 'error');
+        }
 
         // Fullscreen helpers
         const fsBtn = document.getElementById('fsToggle');
@@ -566,10 +759,12 @@
                     fsTarget.mozRequestFullScreen();
                 } else if (fsTarget.msRequestFullscreen) {
                     fsTarget.msRequestFullscreen();
+                } else {
+                    throw new Error('Fullscreen API not supported');
                 }
             } catch (e) {
-                // No-op; some browsers reject silently if disallowed
                 console.warn('Fullscreen not available', e);
+                showNotification('Fullscreen not supported in this browser', 'warning');
             }
         };
 
@@ -583,9 +778,12 @@
                     document.mozCancelFullScreen();
                 } else if (document.msExitFullscreen) {
                     document.msExitFullscreen();
+                } else {
+                    throw new Error('Exit fullscreen not supported');
                 }
             } catch (e) {
                 console.warn('Exit fullscreen failed', e);
+                showNotification('Could not exit fullscreen', 'error');
             }
         };
 
